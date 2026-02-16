@@ -1,0 +1,10 @@
+__pycache__/
+*.pyc
+*.db
+*.log
+extracted data/
+highscore.json
+users.json
+browser_data_*.txt
+7_Malware/extracted data/
+7_Malware/__pycache__/
