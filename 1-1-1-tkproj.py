@@ -1,6 +1,6 @@
 import tkinter  as tk
 
-root = tk.Tk()            # Create the main window
+root = tk.Tk()            # Create the main window in the frame
 # root.title("My First App") # Window title
 root.title("Calculator")
 root.geometry("400x300")   # Size (width x height)
