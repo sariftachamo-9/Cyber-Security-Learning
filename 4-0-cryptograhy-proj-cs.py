@@ -4,7 +4,7 @@
 from cryptography.fernet import Fernet
 
 #fernet for key and used that key for cipher text
-key = Fernet.generate_key()
+key = Fernet.generate_key() 
 print("Key is:",key)
 
 cipher = Fernet(key)
